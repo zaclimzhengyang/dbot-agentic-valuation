@@ -1,6 +1,6 @@
 # DBOT - AI Agentic Workflow for Systematic Long-Term Investing
 
-An AI-powered multi-agent valuation system based on the paper ["DBOT: Artificial Intelligence for Systematic Long-Term Investing"](https://arxiv.org/abs/2505.15297) by Vasant Dhar and Joao Sedoc (NYU, 2025). It performs fundamental stock valuation using Aswath Damodaran's DCF methodology, enhanced with specialized AI agents for consensus analysis, news sentiment, comparable company analysis, and sensitivity testing.
+An AI-powered multi-agent valuation system based on the paper ["DBOT: Artificial Intelligence for Systematic Long-Term Investing"](https://arxiv.org/abs/2504.05639) by Vasant Dhar and Joao Sedoc (NYU, 2025). It performs fundamental stock valuation using Aswath Damodaran's DCF methodology, enhanced with specialized AI agents for consensus analysis, news sentiment, comparable company analysis, and sensitivity testing.
 
 ## How It Works
 
